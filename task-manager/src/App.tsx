@@ -27,6 +27,7 @@ function App() {
       const newTask: Task = {
         id: Date.now().toString(),
         title: title,
+        
       };
 
       setTasks([...tasks, newTask]);
